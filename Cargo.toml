@@ -5,7 +5,7 @@ members = [
 ]
 
 [package]
-name = "mv-tracing-loki"
+name = "tracing-loki"
 description = "A tracing layer for shipping logs to Grafana Loki"
 authors = ["hrxi <hrrrxi@gmail.com>"]
 repository = "https://github.com/hrxi/tracing-loki"
@@ -31,7 +31,7 @@ url = "2.5.*"
 opentelemetry = "0.33.*"
 
 [dev-dependencies]
-tokio = { version = "1.52.*", features = ["macros", "rt-multi-thread"] }
+tokio = { version = "1.*", features = ["macros", "rt-multi-thread"] }
 
 [features]
 default = ["compat-0-2-1", "native-tls"]
